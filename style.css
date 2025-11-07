@@ -1,0 +1,25 @@
+body{
+    border: 2px rgb(0, 255, 8) solid;
+    height: 100vw;
+}
+
+#test{
+    background-color: aqua;
+    padding: 30px;
+    width: fit-content;
+
+}
+
+#div0{
+    width: fit-content;
+    border: 1px red solid;
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+}
+
+.testdiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
